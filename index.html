@@ -713,10 +713,12 @@ th.us.rv{transform:translateY(-30px)}
 .gm-stars{font-size:22px;margin-bottom:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .gm-stars b{font-weight:800}.gm-stars span{color:var(--coral);font-size:24px;letter-spacing:2px}
 .gm-stars i{font-style:normal;color:var(--royal);font-weight:600}
-.gm-shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
-.gm-shots div{aspect-ratio:1;border-radius:14px;background:repeating-linear-gradient(135deg,#d9d3ea 0 14px,#cfc7e4 14px 28px);display:flex;align-items:flex-end;padding:8px}
-.gm-shots div.af{background:linear-gradient(160deg,var(--royal),var(--ruby))}
-.gm-shots small{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.9);color:var(--plum);border-radius:999px;padding:3px 10px}
+.gm-facts{list-style:none;margin:0 0 24px;padding:18px 0 0;border-top:2px solid #ece8f4;display:flex;flex-direction:column;gap:14px}
+.gm-facts li{display:flex;align-items:center;gap:16px}
+.gm-facts .ck{flex:none;width:40px;height:40px;border-radius:50%;background:var(--royal);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.gm-facts .ck.pl{background:var(--ruby);font-size:15px;padding-left:3px}
+.gm-facts b{display:block;font-size:23px;font-weight:700;line-height:1.2}
+.gm-facts em{display:block;font-style:normal;font-size:17px;color:#6b6280;margin-top:2px}
 .gm-btns{display:flex;gap:12px}
 .gm-btns span{border:2px solid var(--royal);color:var(--royal);border-radius:999px;padding:10px 20px;font-weight:600;font-size:20px}
 .gm-btns span.on{background:var(--ruby);border-color:var(--ruby);color:var(--white)}
@@ -811,7 +813,11 @@ th.us.rv{transform:translateY(-30px)}
     <div class="gm-card">
       <div class="gm-name">A2Z · Just Call Zoba</div>
       <div class="gm-stars"><b>5.0</b> <span>★★★★★</span> <i>Handyman · Little Rock, AR</i></div>
-      <div class="gm-shots"><div><small>Before</small></div><div class="af"><small>After</small></div><div><small>Before</small></div><div class="af"><small>After</small></div></div>
+      <ul class="gm-facts">
+        <li><span class="ck">✓</span><div><b>Finished a week early</b><em>From a customer review</em></div></li>
+        <li><span class="ck">✓</span><div><b>30+ neighbors asked for a quote</b><em>Requests come straight to Zoba</em></div></li>
+        <li><span class="ck pl">▶</span><div><b>Before-and-after videos</b><em>Real Little Rock jobs, start to finish</em></div></li>
+      </ul>
       <div class="gm-btns"><span class="on">Request a quote</span><span>Call</span><span>Website</span></div>
     </div>
     <div class="gm-tag">What homeowners would see on Google, Yelp and ChatGPT.</div>
